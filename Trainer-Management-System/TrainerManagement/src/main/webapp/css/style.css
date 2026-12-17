@@ -1,0 +1,2423 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* ========================================
+   1. GLOBAL STYLES
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #087e75;
+    --primary-dark: #104c48;
+    --secondary: #c49a52;
+    --background: #f5f7f4;
+    --white: #ffffff;
+    --text: #263c39;
+    --muted: #7c8c86;
+    --border: #e4eae4;
+    --success: #16866c;
+    --danger: #d65353;
+    --shadow: 0 8px 25px rgba(16, 76, 72, 0.06);
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: var(--text);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* ========================================
+   2. LOGIN AND REGISTER
+======================================== */
+
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    background: linear-gradient(135deg, #e7f2ed, #faf7ed);
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 430px;
+    background: var(--white);
+    padding: 40px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+}
+
+.auth-container h1 {
+    font-size: 27px;
+    color: var(--primary-dark);
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.auth-container .subtitle {
+    color: var(--muted);
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 13px;
+}
+
+.auth-container label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 7px;
+    color: var(--text);
+}
+
+.auth-container input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    outline: none;
+    margin-bottom: 18px;
+    font-size: 13px;
+}
+
+.auth-container input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(8, 126, 117, 0.10);
+}
+
+.auth-container button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    background: var(--primary);
+    color: white;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.auth-container button:hover {
+    background: var(--primary-dark);
+}
+
+.auth-container .auth-link {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.auth-container .auth-link a {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.error-message,
+.error {
+    background: #fff0ed;
+    color: var(--danger);
+    border: 1px solid #f5d6d0;
+    padding: 11px;
+    border-radius: 8px;
+    font-size: 12px;
+    margin-bottom: 17px;
+}
+
+.success-message {
+    background: #e9f9f1;
+    color: var(--success);
+    border: 1px solid #c9efdd;
+    padding: 11px;
+    border-radius: 8px;
+    font-size: 12px;
+    margin-bottom: 17px;
+}
+
+/* ========================================
+   3. COMMON NAVBAR
+======================================== */
+
+.navbar {
+    min-height: 75px;
+    background: var(--white);
+    padding: 15px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow);
+}
+
+.navbar h2 {
+    font-size: 21px;
+    color: var(--primary-dark);
+    font-weight: 800;
+}
+
+.navbar > div {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navbar a {
+    color: #65766f;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.navbar a:hover {
+    color: var(--primary);
+}
+
+.logout-form {
+    margin: 0;
+}
+
+.logout-btn {
+    background: #fff0ed;
+    color: var(--danger);
+    border: none;
+    border-radius: 8px;
+    padding: 9px 17px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.logout-btn:hover {
+    background: var(--danger);
+    color: white;
+}
+
+/* ========================================
+   4. COMMON DASHBOARD
+======================================== */
+
+.dashboard-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+
+.dashboard-container > h1 {
+    color: var(--primary-dark);
+    font-size: 27px;
+    margin-bottom: 5px;
+}
+
+.dashboard-container > p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 30px;
+}
+
+.dashboard-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 25px;
+    max-width: 320px;
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-4px);
+}
+
+.dashboard-card h3 {
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.dashboard-card h1 {
+    font-size: 34px;
+    color: var(--primary);
+    margin-top: 10px;
+}
+
+.primary-link {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 22px;
+    border-radius: 8px;
+    background: var(--primary);
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.primary-link:hover {
+    background: var(--primary-dark);
+}
+
+/* ========================================
+   5. COMMON FORMS
+======================================== */
+
+.form-container {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 35px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.form-container h2 {
+    color: var(--primary-dark);
+    font-size: 22px;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    outline: none;
+    font-size: 13px;
+    background: white;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(8, 126, 117, 0.10);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 90px;
+}
+
+.submit-btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.submit-btn:hover {
+    background: var(--primary-dark);
+}
+
+/* ========================================
+   6. COMMON TABLES
+======================================== */
+
+.table-container,
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+}
+
+thead {
+    background: #eaf3ef;
+}
+
+th {
+    color: var(--primary-dark);
+    font-size: 11px;
+    font-weight: 700;
+    text-align: left;
+    padding: 16px;
+    white-space: nowrap;
+}
+
+td {
+    padding: 15px 16px;
+    font-size: 12px;
+    color: #596b64;
+    border-top: 1px solid var(--border);
+}
+
+tbody tr:hover {
+    background: #f6faf7;
+}
+
+/* ========================================
+   7. BUTTONS
+======================================== */
+
+.action-btn {
+    display: inline-block;
+    padding: 7px 12px;
+    border-radius: 7px;
+    font-size: 11px;
+    font-weight: 600;
+    border: none;
+    margin: 2px;
+}
+
+.edit-btn {
+    background: #e6f2ef;
+    color: var(--primary);
+}
+
+.delete-btn {
+    background: #fff0ed;
+    color: var(--danger);
+    border: none;
+    padding: 8px 13px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.delete-btn:hover {
+    background: var(--danger);
+    color: white;
+}
+
+.view-btn {
+    background: #e8f8f1;
+    color: var(--success);
+}
+
+/* ========================================
+   8. SEARCH
+======================================== */
+
+.search-container,
+.search-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 22px;
+    flex-wrap: wrap;
+}
+
+.search-container input,
+.search-form input {
+    width: 100%;
+    max-width: 350px;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    outline: none;
+    background: white;
+}
+
+.search-container button,
+.search-form button {
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 11px 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.search-container button:hover,
+.search-form button:hover {
+    background: var(--primary-dark);
+}
+
+/* ========================================
+   9. PROFILE
+======================================== */
+
+.profile-container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 14px;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+}
+
+.profile-container h2 {
+    color: var(--primary-dark);
+    margin-bottom: 25px;
+}
+
+.profile-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 15px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.profile-item label {
+    font-weight: 600;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.profile-item span {
+    color: var(--text);
+    font-size: 13px;
+}
+
+/* ========================================
+   10. ADMIN DASHBOARD LAYOUT
+======================================== */
+
+.admin-body {
+    display: flex;
+    min-height: 100vh;
+    background: var(--background);
+    color: var(--text);
+}
+
+/* Sidebar */
+
+.admin-sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #123f3b;
+    color: white;
+    padding: 28px 18px;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.sidebar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 8px 35px;
+}
+
+.brand-icon {
+    width: 43px;
+    height: 43px;
+    background: var(--secondary);
+    border-radius: 12px;
+    display: grid;
+    place-items: center;
+    color: white;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.sidebar-brand h2 {
+    color: white;
+    font-size: 18px;
+}
+
+.sidebar-brand p {
+    color: #b7d0c9;
+    font-size: 11px;
+}
+
+.sidebar-section {
+    color: #91b6aa;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    padding: 12px;
+}
+
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 14px;
+    margin: 5px 0;
+    color: #dcece6;
+    border-radius: 9px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.sidebar-link span {
+    font-size: 19px;
+}
+
+.sidebar-link:hover,
+.sidebar-link.active {
+    background: var(--primary);
+    color: white;
+}
+
+.sidebar-bottom {
+    margin-top: auto;
+    border-top: 1px solid #315d55;
+    padding-top: 20px;
+}
+
+.admin-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.profile-avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: var(--secondary);
+    display: grid;
+    place-items: center;
+    color: white;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.admin-profile h4 {
+    color: white;
+    font-size: 12px;
+}
+
+.admin-profile p {
+    color: #b7d0c9;
+    font-size: 11px;
+}
+
+.sidebar-logout {
+    width: 100%;
+    background: #28544d;
+    color: white;
+    text-align: left;
+    border: none;
+    padding: 12px 15px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.sidebar-logout:hover {
+    background: var(--danger);
+}
+
+/* Main content */
+
+.admin-main {
+    flex: 1;
+    min-width: 0;
+    min-height: 100vh;
+    margin-left: 0;
+}
+
+.admin-topbar {
+    background: white;
+    min-height: 85px;
+    padding: 18px 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--border);
+}
+
+.admin-topbar h3 {
+    font-size: 17px;
+    color: var(--primary-dark);
+}
+
+.admin-topbar p {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.topbar-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.admin-content {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 35px;
+}
+
+/* Welcome banner */
+
+.welcome-banner {
+    background: linear-gradient(120deg, #104c48, #087e75);
+    color: white;
+    padding: 35px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 35px;
+    box-shadow: 0 10px 25px rgba(16, 76, 72, 0.13);
+}
+
+.welcome-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #d4e9df;
+}
+
+.welcome-banner h1 {
+    color: white;
+    margin: 10px 0;
+    font-size: 27px;
+}
+
+.welcome-banner p {
+    color: #e0f0e9;
+    font-size: 13px;
+}
+
+.welcome-icon {
+    font-size: 65px;
+    color: #e1ddc8;
+    padding: 0 20px;
+}
+
+/* Section headings */
+
+.section-heading {
+    margin: 30px 0 18px;
+}
+
+.section-heading h2 {
+    font-size: 19px;
+    color: var(--primary-dark);
+}
+
+.section-heading p {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 4px;
+}
+
+/* Statistics */
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    padding: 23px;
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(16, 76, 72, 0.10);
+}
+
+.stat-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.stat-card h2 {
+    color: var(--primary-dark);
+    font-size: 27px;
+    margin: 18px 0 5px;
+}
+
+.stat-card p {
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.stat-icon {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    font-size: 20px;
+}
+
+.blue {
+    background: #e1f1ed;
+    color: var(--primary);
+}
+
+.purple {
+    background: #f7efdf;
+    color: #a47a32;
+}
+
+.green {
+    background: #e4f4eb;
+    color: var(--success);
+}
+
+/* Quick actions */
+
+.action-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.action-card {
+    display: block;
+    background: white;
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    box-shadow: var(--shadow);
+    transition: 0.3s;
+}
+
+.action-card:hover {
+    transform: translateY(-5px);
+    border-color: #a8cfc0;
+}
+
+.action-icon {
+    width: 43px;
+    height: 43px;
+    border-radius: 11px;
+    display: grid;
+    place-items: center;
+    background: #e1f1ed;
+    color: var(--primary);
+    font-size: 22px;
+    margin-bottom: 17px;
+}
+
+.purple-action {
+    background: #f7efdf;
+    color: #a47a32;
+}
+
+.action-card h3 {
+    color: var(--primary-dark);
+    margin-bottom: 8px;
+    font-size: 15px;
+}
+
+.action-card p {
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 17px;
+}
+
+.action-card span {
+    font-size: 12px;
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.admin-footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 45px;
+    padding: 20px;
+}
+
+/* ========================================
+   11. MANAGE TRAINERS AND RECORDS
+======================================== */
+
+/* Page container */
+
+.page-container,
+.records-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 35px;
+}
+
+.page-container > h1,
+.records-heading h1 {
+    color: var(--primary-dark);
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+/* Records heading */
+
+.records-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.records-label {
+    color: #a47a32;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.records-heading p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.records-count {
+    background: white;
+    border: 1px solid var(--border);
+    padding: 17px 25px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.records-count span {
+    display: block;
+    font-size: 11px;
+    color: var(--muted);
+}
+
+.records-count strong {
+    display: block;
+    color: var(--primary);
+    font-size: 27px;
+    margin-top: 5px;
+}
+
+/* Panels */
+
+.admin-panel,
+.records-table-card {
+    background: white;
+    padding: 25px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    margin-bottom: 28px;
+}
+
+.admin-list-header,
+.records-table-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+}
+
+.admin-list-header h3,
+.records-table-heading h2 {
+    font-size: 19px;
+    color: var(--primary-dark);
+    margin-bottom: 6px;
+}
+
+.admin-list-header p,
+.records-table-heading span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+/* Add trainer form */
+
+.form-grid,
+.admin-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.form-grid input,
+.admin-form-group input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    outline: none;
+    background: #fbfcfa;
+    color: var(--text);
+    font-size: 13px;
+}
+
+.form-grid input:focus,
+.admin-form-group input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(8, 126, 117, 0.10);
+}
+
+.admin-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.admin-form-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: #38534d;
+}
+
+.admin-form-button {
+    justify-content: flex-end;
+}
+
+/* Primary buttons */
+
+.form-grid button,
+.admin-primary-btn {
+    border: none;
+    border-radius: 9px;
+    background: var(--primary);
+    color: white;
+    padding: 12px 20px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.form-grid button:hover,
+.admin-primary-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-1px);
+}
+
+/* Search form */
+
+.admin-search-form,
+.records-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 22px;
+}
+
+.admin-search-form input,
+.records-search input {
+    width: 100%;
+    max-width: 380px;
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    outline: none;
+    background: #fbfcfa;
+    color: var(--text);
+}
+
+.admin-search-form input:focus,
+.records-search input:focus {
+    border-color: var(--primary);
+}
+
+.admin-search-form button,
+.records-search button {
+    padding: 12px 20px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.admin-search-form button:hover,
+.records-search button:hover {
+    background: var(--primary-dark);
+}
+
+.admin-clear-btn,
+.records-search a {
+    padding: 11px 15px;
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Management and records tables */
+
+.admin-table-wrapper,
+.records-table-card .table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid var(--border);
+    border-radius: 11px;
+}
+
+.admin-data-table,
+.records-page table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+    background: white;
+}
+
+.admin-data-table thead,
+.records-page thead {
+    background: #eaf3ef;
+}
+
+.admin-data-table th,
+.records-page th {
+    padding: 15px 14px;
+    text-align: left;
+    color: var(--primary-dark);
+    font-size: 12px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.admin-data-table td,
+.records-page td {
+    padding: 14px;
+    border-top: 1px solid #edf0ec;
+    color: #53665f;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.admin-data-table tbody tr:hover,
+.records-page tbody tr:hover {
+    background: #f5faf7;
+}
+
+.admin-data-table td:first-child {
+    font-weight: 700;
+    color: var(--primary);
+}
+
+/* Delete button */
+
+.admin-delete-btn {
+    background: #fff0ed;
+    color: #c64e43;
+    border: 1px solid #f5d6d0;
+    border-radius: 7px;
+    padding: 8px 13px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 12px;
+}
+
+.admin-delete-btn:hover {
+    background: #c64e43;
+    color: white;
+}
+
+/* Empty records */
+
+.admin-empty,
+.empty-records {
+    text-align: center;
+    padding: 30px !important;
+    color: var(--muted) !important;
+}
+
+.records-footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 11px;
+    padding: 30px 0 10px;
+}
+
+.admin-error {
+    background: #fff0ed;
+    color: #bd443c;
+    border: 1px solid #f2d1ca;
+    padding: 13px 16px;
+    border-radius: 9px;
+    margin-bottom: 20px;
+}
+
+/* ========================================
+   12. RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1000px) {
+
+    .admin-sidebar {
+        width: 220px;
+    }
+
+    .admin-content {
+        padding: 25px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+
+    .admin-body {
+        flex-direction: column;
+    }
+
+    .admin-sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+
+    .sidebar-bottom {
+        margin-top: 20px;
+    }
+
+    .admin-main {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .admin-content {
+        padding: 20px;
+    }
+
+    .admin-topbar {
+        padding: 18px;
+    }
+
+    .stats-grid,
+    .action-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .welcome-banner {
+        padding: 25px;
+    }
+
+    .welcome-banner h1 {
+        font-size: 22px;
+    }
+
+    .welcome-icon {
+        font-size: 40px;
+        padding: 0;
+    }
+
+    .page-container,
+    .records-container {
+        padding: 25px 18px;
+    }
+
+    .records-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .form-grid,
+    .admin-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-panel,
+    .records-table-card {
+        padding: 18px;
+    }
+
+    .profile-container {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    .profile-item {
+        flex-direction: column;
+        gap: 5px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .navbar > div {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .auth-container {
+        padding: 25px;
+    }
+
+    .form-container {
+        margin: 20px;
+        padding: 22px;
+    }
+
+    .search-container,
+    .search-form,
+    .admin-search-form,
+    .records-search {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .search-container input,
+    .search-form input,
+    .admin-search-form input,
+    .records-search input {
+        max-width: 100%;
+    }
+
+    .admin-list-header {
+        align-items: flex-start;
+    }
+
+    .records-count {
+        width: 100%;
+    }
+}
+
+/* ========================================
+   13. LOGIN AND REGISTER PAGE FIX
+   ======================================== */
+
+.auth-page {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 20px;
+    background: linear-gradient(135deg, #e7f2ed, #faf7ed);
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 480px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-card {
+    width: 100%;
+    background: #ffffff;
+    padding: 40px;
+    border: 1px solid #e4eae4;
+    border-radius: 18px;
+    box-shadow: 0 12px 35px rgba(16, 76, 72, 0.10);
+}
+
+.auth-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    color: #104c48;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.auth-brand-icon {
+    width: 42px;
+    height: 42px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: #087e75;
+    color: white;
+    font-size: 22px;
+}
+
+.auth-card h1 {
+    text-align: center;
+    color: #104c48;
+    font-size: 27px;
+    margin-bottom: 8px;
+}
+
+.auth-card .subtitle {
+    text-align: center;
+    color: #7c8c86;
+    font-size: 13px;
+    margin-bottom: 28px;
+}
+
+.auth-card label {
+    display: block;
+    color: #263c39;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.auth-card input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #e4eae4;
+    border-radius: 9px;
+    outline: none;
+    margin-bottom: 19px;
+    font-size: 13px;
+    background: #fbfcfa;
+}
+
+.auth-card input:focus {
+    border-color: #087e75;
+    box-shadow: 0 0 0 3px rgba(8, 126, 117, 0.10);
+}
+
+.auth-card button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    background: #087e75;
+    color: white;
+    border-radius: 9px;
+    font-size: 13px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.auth-card button:hover {
+    background: #104c48;
+}
+
+.auth-card .auth-link {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 12px;
+    color: #7c8c86;
+}
+
+.auth-card .auth-link a {
+    color: #087e75;
+    font-weight: 700;
+}
+
+.auth-footer {
+    color: #7c8c86;
+    font-size: 11px;
+    text-align: center;
+    margin-top: 22px;
+}
+
+.auth-card .success {
+    background: #e9f9f1;
+    color: #16866c;
+    border: 1px solid #c9efdd;
+    padding: 11px;
+    border-radius: 8px;
+    font-size: 12px;
+    margin-bottom: 17px;
+}
+
+.auth-card .error {
+    background: #fff0ed;
+    color: #d65353;
+    border: 1px solid #f5d6d0;
+    padding: 11px;
+    border-radius: 8px;
+    font-size: 12px;
+    margin-bottom: 17px;
+}
+
+
+/* ========================================
+   14. REGISTER PAGE
+   ======================================== */
+
+.register-page {
+    align-items: flex-start;
+}
+
+.register-page .auth-container {
+    max-width: 760px;
+}
+
+.register-card {
+    padding: 35px 40px;
+}
+
+.auth-form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 20px;
+}
+
+.auth-field {
+    min-width: 0;
+}
+
+.auth-full-width {
+    grid-column: 1 / -1;
+}
+
+
+/* ========================================
+   15. TRAINER NAVBAR
+   ======================================== */
+
+.trainer-page {
+    min-height: 100vh;
+    background: #f5f7f4;
+}
+
+.trainer-navbar {
+    min-height: 78px;
+    padding: 15px 6%;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.trainer-navbar h2 {
+    font-size: 22px;
+    letter-spacing: -0.5px;
+}
+
+.trainer-navbar .trainer-nav-links {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.trainer-navbar .trainer-nav-links a {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.trainer-navbar .trainer-nav-links a.trainer-nav-active {
+    color: #087e75;
+}
+
+.trainer-navbar .logout-form {
+    display: flex;
+    align-items: center;
+}
+
+
+/* ========================================
+   16. TRAINER DASHBOARD
+   ======================================== */
+
+.trainer-dashboard-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 25px;
+}
+
+.trainer-welcome-banner {
+    background: linear-gradient(120deg, #104c48, #087e75);
+    color: white;
+    padding: 40px;
+    border-radius: 17px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 35px;
+    box-shadow: 0 10px 25px rgba(16, 76, 72, 0.13);
+}
+
+.trainer-welcome-label {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #d4e9df;
+}
+
+.trainer-welcome-banner h1 {
+    color: white;
+    font-size: 28px;
+    margin: 10px 0;
+}
+
+.trainer-welcome-banner p {
+    color: #e0f0e9;
+    font-size: 13px;
+}
+
+.trainer-welcome-icon {
+    font-size: 65px;
+    color: #e1ddc8;
+    padding: 0 20px;
+}
+
+.trainer-section-heading {
+    margin-bottom: 20px;
+}
+
+.trainer-section-heading h2 {
+    font-size: 20px;
+    color: #104c48;
+}
+
+.trainer-section-heading p {
+    font-size: 12px;
+    color: #7c8c86;
+    margin-top: 4px;
+}
+
+.trainer-dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.trainer-info-card {
+    background: white;
+    border: 1px solid #e4eae4;
+    border-radius: 14px;
+    padding: 25px;
+    min-width: 0;
+    box-shadow: 0 8px 25px rgba(16, 76, 72, 0.06);
+    transition: 0.3s;
+}
+
+.trainer-info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(16, 76, 72, 0.10);
+}
+
+.trainer-info-icon {
+    width: 43px;
+    height: 43px;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+    background: #e1f1ed;
+    color: #087e75;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.trainer-info-card h3 {
+    font-size: 14px;
+    color: #104c48;
+    margin-bottom: 9px;
+}
+
+.trainer-info-card p {
+    font-size: 13px;
+    color: #7c8c86;
+    overflow-wrap: anywhere;
+}
+
+.trainer-profile-action {
+    margin-top: 30px;
+    padding: 25px;
+    background: white;
+    border: 1px solid #e4eae4;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    box-shadow: 0 8px 25px rgba(16, 76, 72, 0.06);
+}
+
+.trainer-profile-action h2 {
+    font-size: 17px;
+    color: #104c48;
+    margin-bottom: 5px;
+}
+
+.trainer-profile-action p {
+    color: #7c8c86;
+    font-size: 12px;
+}
+
+.trainer-primary-link,
+.trainer-primary-button {
+    display: inline-block;
+    background: #087e75;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 12px 20px;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+    white-space: nowrap;
+}
+
+.trainer-primary-link:hover,
+.trainer-primary-button:hover {
+    background: #104c48;
+}
+
+.trainer-footer {
+    text-align: center;
+    color: #7c8c86;
+    font-size: 11px;
+    padding: 35px 0 10px;
+}
+
+
+/* ========================================
+   17. TRAINER PROFILE PAGE
+   ======================================== */
+
+.trainer-profile-container {
+    max-width: 950px;
+    margin: 0 auto;
+    padding: 40px 25px;
+}
+
+.trainer-profile-heading {
+    margin-bottom: 25px;
+}
+
+.trainer-profile-heading h1 {
+    font-size: 27px;
+    color: #104c48;
+    margin: 8px 0;
+}
+
+.trainer-profile-heading p {
+    font-size: 13px;
+    color: #7c8c86;
+}
+
+.trainer-profile-card {
+    background: white;
+    padding: 35px;
+    border: 1px solid #e4eae4;
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(16, 76, 72, 0.06);
+}
+
+.trainer-profile-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.trainer-profile-field {
+    min-width: 0;
+}
+
+.trainer-profile-field label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    color: #263c39;
+    margin-bottom: 8px;
+}
+
+.trainer-profile-field input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #e4eae4;
+    border-radius: 9px;
+    background: #fbfcfa;
+    color: #263c39;
+    outline: none;
+    font-size: 13px;
+}
+
+.trainer-profile-field input:focus {
+    border-color: #087e75;
+    box-shadow: 0 0 0 3px rgba(8, 126, 117, 0.10);
+}
+
+.trainer-profile-field input[readonly] {
+    background: #edf2ef;
+    color: #7c8c86;
+    cursor: not-allowed;
+}
+
+.trainer-profile-full {
+    grid-column: 1 / -1;
+}
+
+.trainer-profile-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 15px;
+    margin-top: 28px;
+}
+
+.trainer-secondary-link {
+    color: #087e75;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 12px 15px;
+}
+
+.trainer-primary-button {
+    cursor: pointer;
+}
+
+
+/* ========================================
+   18. TRAINER RESPONSIVE DESIGN
+   ======================================== */
+
+@media (max-width: 768px) {
+
+    .register-page {
+        align-items: center;
+    }
+
+    .register-page .auth-container {
+        max-width: 600px;
+    }
+
+    .trainer-dashboard-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .trainer-welcome-banner {
+        padding: 28px;
+    }
+
+    .trainer-welcome-banner h1 {
+        font-size: 23px;
+    }
+
+    .trainer-welcome-icon {
+        font-size: 42px;
+    }
+
+    .trainer-profile-container {
+        padding: 25px 18px;
+    }
+
+    .trainer-profile-card {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .auth-card {
+        padding: 25px;
+    }
+
+    .register-card {
+        padding: 25px;
+    }
+
+    .auth-form-grid,
+    .trainer-profile-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-full-width,
+    .trainer-profile-full {
+        grid-column: auto;
+    }
+
+    .trainer-navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .trainer-navbar .trainer-nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    .trainer-dashboard-container {
+        padding: 25px 18px;
+    }
+
+    .trainer-dashboard-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .trainer-welcome-banner {
+        padding: 23px;
+    }
+
+    .trainer-welcome-banner h1 {
+        font-size: 21px;
+    }
+
+    .trainer-welcome-icon {
+        font-size: 32px;
+        padding: 0;
+    }
+
+    .trainer-profile-action {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .trainer-profile-actions {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .trainer-primary-button,
+    .trainer-primary-link {
+        text-align: center;
+        width: 100%;
+    }
+}
+
+/* =========================================
+   TRAINER DASHBOARD - ADDITIONAL FEATURES
+========================================= */
+
+.trainer-extra-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin-top: 28px;
+}
+
+.trainer-extra-card {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 16px;
+    border: 1px solid #e5ebe7;
+    box-shadow: 0 5px 18px rgba(16, 76, 72, 0.05);
+}
+
+.trainer-extra-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 24px;
+}
+
+.trainer-extra-heading h2,
+.trainer-extra-card h2 {
+    color: #104c48;
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.trainer-extra-heading p {
+    color: #75817b;
+    font-size: 14px;
+}
+
+.completion-number {
+    color: #087e75;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.completion-track {
+    height: 11px;
+    width: 100%;
+    background: #e8efeb;
+    border-radius: 20px;
+    overflow: hidden;
+    margin-bottom: 14px;
+}
+
+.completion-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #087e75, #46b5a5);
+    border-radius: 20px;
+    transition: width 0.5s ease;
+}
+
+.completion-message {
+    color: #75817b;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.trainer-text-link {
+    color: #087e75;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.trainer-text-link:hover {
+    text-decoration: underline;
+}
+
+.trainer-account-row {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 15px 0;
+    border-bottom: 1px solid #edf0ed;
+}
+
+.trainer-account-row span {
+    color: #84908a;
+    font-size: 13px;
+}
+
+.trainer-account-row strong {
+    color: #253d36;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.trainer-account-status {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #087e75;
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 18px;
+}
+
+.status-dot {
+    height: 9px;
+    width: 9px;
+    background: #20a477;
+    border-radius: 50%;
+}
+
+@media (max-width: 768px) {
+    .trainer-extra-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .trainer-extra-card {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 480px) {
+    .trainer-extra-heading {
+        align-items: flex-start;
+    }
+
+    .completion-number {
+        font-size: 23px;
+    }
+}
+
+/* ==========================================
+   PROFESSIONAL TRAINER PROFILE PAGE
+   ========================================== */
+
+.professional-profile-container {
+    max-width: 1100px;
+    width: 92%;
+    margin: 45px auto;
+}
+
+.professional-profile-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 28px;
+}
+
+.profile-eyebrow {
+    display: inline-block;
+    color: #087e75;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 9px;
+}
+
+.professional-profile-heading h1 {
+    color: #173f3a;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.professional-profile-heading p {
+    color: #788780;
+    font-size: 14px;
+}
+
+.profile-back-link {
+    color: #087e75;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.profile-back-link:hover {
+    text-decoration: underline;
+}
+
+/* Profile Banner */
+
+.professional-profile-banner {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 32px;
+    background: linear-gradient(120deg, #104c48, #087e75);
+    border-radius: 18px;
+    color: white;
+    margin-bottom: 26px;
+    box-shadow: 0 10px 25px rgba(16, 76, 72, 0.12);
+}
+
+.profile-avatar {
+    width: 85px;
+    height: 85px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: #ffffff;
+    color: #087e75;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 29px;
+    font-weight: 800;
+    border: 4px solid rgba(255,255,255,0.25);
+}
+
+.profile-banner-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.profile-banner-details .profile-eyebrow {
+    color: #bce8df;
+}
+
+.profile-banner-details h2 {
+    font-size: 25px;
+    margin-bottom: 7px;
+    overflow-wrap: anywhere;
+}
+
+.profile-banner-details p {
+    color: #d6ebe6;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.profile-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 14px;
+    padding: 7px 12px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.13);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.profile-status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #7df0b3;
+}
+
+.profile-id-box {
+    padding: 15px 20px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.12);
+    text-align: center;
+}
+
+.profile-id-box span {
+    display: block;
+    color: #c9e6df;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    margin-bottom: 7px;
+}
+
+.profile-id-box strong {
+    font-size: 21px;
+}
+
+/* Profile Cards */
+
+.professional-profile-card {
+    background: #ffffff;
+    border: 1px solid #e6ece8;
+    border-radius: 16px;
+    padding: 30px;
+    margin-bottom: 22px;
+    box-shadow: 0 5px 20px rgba(16, 76, 72, 0.04);
+}
+
+.profile-card-heading {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding-bottom: 23px;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #edf1ee;
+}
+
+.profile-heading-icon {
+    width: 45px;
+    height: 45px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: #e9f5f1;
+    color: #087e75;
+    font-size: 23px;
+}
+
+.profile-card-heading h2 {
+    color: #173f3a;
+    font-size: 19px;
+    margin-bottom: 6px;
+}
+
+.profile-card-heading p {
+    color: #829089;
+    font-size: 13px;
+}
+
+/* Fields */
+
+.professional-profile-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+}
+
+.professional-profile-field {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.professional-profile-field label {
+    color: #40564e;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.professional-profile-field input {
+    width: 100%;
+    min-width: 0;
+    padding: 13px 15px;
+    border: 1px solid #dce6e0;
+    border-radius: 9px;
+    background: #f8faf8;
+    color: #263d35;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.professional-profile-field input:disabled {
+    opacity: 1;
+    color: #40564e;
+    cursor: default;
+}
+
+.professional-profile-field input:not(:disabled):focus {
+    border-color: #087e75;
+    background: #ffffff;
+    box-shadow: 0 0 0 3px rgba(8,126,117,0.09);
+}
+
+.professional-profile-field .profile-readonly {
+    background: #edf2ef;
+    color: #75827b;
+}
+
+.profile-full-width {
+    grid-column: 1 / -1;
+}
+
+/* Buttons */
+
+.professional-profile-actions {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 12px;
+    margin: 28px 0;
+}
+
+.profile-edit-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile-edit-button,
+.profile-save-button,
+.profile-cancel-button {
+    padding: 12px 22px;
+    border-radius: 9px;
+    border: none;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.profile-edit-button,
+.profile-save-button {
+    background: #087e75;
+    color: #ffffff;
+}
+
+.profile-edit-button:hover,
+.profile-save-button:hover {
+    background: #104c48;
+    transform: translateY(-1px);
+}
+
+.profile-cancel-button {
+    background: #edf2ef;
+    color: #40564e;
+}
+
+.profile-cancel-button:hover {
+    background: #dfe8e2;
+}
+
+/* Alerts */
+
+.profile-alert {
+    padding: 14px 18px;
+    border-radius: 9px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.profile-alert-success {
+    background: #e8f7ef;
+    border: 1px solid #bce8ce;
+    color: #237449;
+}
+
+.profile-alert-error {
+    background: #fff0ee;
+    border: 1px solid #f1c5bd;
+    color: #b44236;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .professional-profile-container {
+        margin: 28px auto;
+    }
+
+    .professional-profile-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .professional-profile-banner {
+        flex-wrap: wrap;
+        padding: 24px;
+    }
+
+    .profile-id-box {
+        width: 100%;
+        text-align: left;
+    }
+
+    .professional-profile-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-full-width {
+        grid-column: auto;
+    }
+
+    .professional-profile-card {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 480px) {
+    .profile-avatar {
+        width: 68px;
+        height: 68px;
+        font-size: 23px;
+    }
+
+    .profile-banner-details h2 {
+        font-size: 21px;
+    }
+
+    .professional-profile-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .profile-edit-button {
+        width: 100%;
+    }
+
+    .profile-edit-actions {
+        width: 100%;
+    }
+
+    .profile-edit-actions button {
+        flex: 1;
+    }
+}
+
