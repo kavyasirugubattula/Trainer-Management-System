@@ -19,9 +19,10 @@
 8. [Project Architecture](#project-architecture)
 9. [Database Design](#database-design)
 10. [Project Documentation](#project-documentation)
-11. [Installation and Setup](#installation-and-setup)
-12. [Future Enhancements](#future-enhancements)
-13. [Conclusion](#conclusion)
+11. [Project Presentation and Video](#project-presentation-and-video)
+12. [Installation and Setup](#installation-and-setup)
+13. [Future Enhancements](#future-enhancements)
+14. [Conclusion](#conclusion)
 
 ---
 
@@ -236,6 +237,20 @@ Click the link below to open the detailed project documentation.
 ### [📄 Click Here – Trainer Management System Documentation](https://docs.google.com/document/d/1oF7OjStQmhjl5VepjylK-Ft1bBI1-Txk/edit)
 
 The documentation link contains the detailed project document provided separately.
+
+---
+
+## Project Presentation and Video
+
+### PowerPoint Presentation
+
+[📊 Click Here – View Trainer Management System PPT](https://docs.google.com/presentation/d/1XtKntln2OEo7I99AipBxUhr5csfviqIy/edit?slide=id.p1#slide=id.p1)
+
+[📥 Click Here – Open PPT Sharing Link](https://docs.google.com/presentation/d/1XtKntln2OEo7I99AipBxUhr5csfviqIy/edit?usp=sharing&ouid=107387481267746640923&rtpof=true&sd=true)
+
+### Project Demonstration Video
+
+[🎥 Click Here – Project Demonstration Video](https://docs.google.com/presentation/d/1XtKntln2OEo7I99AipBxUhr5csfviqIy/edit?usp=sharing&ouid=107387481267746640923&rtpof=true&sd=true)
 
 ---
 
