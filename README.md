@@ -252,10 +252,13 @@ The complete project documentation explains the project overview, objectives, mo
 
 [Click Here to View Project Presentation](https://docs.google.com/presentation/d/1XtKntln2OEo7I99AipBxUhr5csfviqIy/edit?slide=id.p1#slide=id.p1)
 
+### PPT Sharing Link
+
+[Click Here to Open PPT Sharing Link](https://docs.google.com/presentation/d/1XtKntln2OEo7I99AipBxUhr5csfviqIy/edit?usp=sharing&ouid=107387481267746640923&rtpof=true&sd=true)
 
 ### Project Demonstration Video
 
-[Click Here to Watch Project Demonstration Video](https://drive.google.com/file/d/1ZJo91E5hDW5Chz8RhUHuWojCIgJ3PNwe/view?usp=sharing)
+[Click Here to Watch Project Demonstration Video](https://drive.google.com/file/d/1ZJo91E5hDW5Chz8RhUHuWojCIgJ3PNwe/view)
 
 ---
 
