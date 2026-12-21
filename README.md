@@ -26,42 +26,43 @@
 
 ---
 
-## 1. Project Overview
+## Project Overview
 
-The Trainer Management System is a Java Full Stack Web Development project designed to manage trainer information efficiently. The application provides separate functionalities for Admin and Trainer users.
+The Trainer Management System is a Java Full Stack web application developed to manage trainer information efficiently.
 
-The Admin can manage trainer records, including adding, viewing, updating, and deleting trainer details. Trainers can register, log in, view their dashboard, and manage their professional information.
+The application provides two types of users: Admin and Trainer. Admin can manage trainer records, while trainers can register, log in, view their profiles, and update their professional details.
 
-The project is developed using Java, JSP, Servlets, JDBC, and MySQL. It follows a layered architecture to maintain proper separation between the presentation, business logic, and database operations.
-
----
-
-## 2. Problem Statement
-
-Managing trainer information manually can be time-consuming and difficult. Maintaining records in physical files or spreadsheets may lead to data duplication, errors, and difficulties in updating information.
-
-There is a need for a centralized web-based application that allows administrators to manage trainer records and trainers to maintain their professional details securely.
-
-The Trainer Management System provides a centralized platform to simplify trainer information management.
+The project is developed using Java, JSP, Servlets, JDBC, and MySQL.
 
 ---
 
-## 3. Project Objectives
+## Problem Statement
 
-- To develop a centralized trainer management application.
-- To provide separate login access for Admin and Trainers.
+Managing trainer information manually can create difficulties such as:
+
+- Maintaining scattered trainer records.
+- Difficulty updating trainer information.
+- Unauthorized access to trainer details.
+- Lack of a centralized management system.
+- Time-consuming manual record management.
+
+This project provides a centralized platform to overcome these problems.
+
+---
+
+## Project Objectives
+
+- To maintain trainer information in a centralized database.
+- To provide secure login for Admin and Trainers.
 - To allow Admin to add, view, update, and delete trainer records.
-- To allow Trainers to register and log in.
-- To enable Trainers to manage their professional information.
-- To maintain trainer details in a MySQL database.
-- To implement session management and role-based authentication.
-- To provide a user-friendly interface.
+- To allow trainers to manage their professional information.
+- To improve data management and accessibility.
 
 ---
 
-## 4. Admin Module
+## Admin Module
 
-The Admin module is responsible for managing trainer information.
+The Admin module provides complete control over trainer management.
 
 ### Admin Functionalities
 
@@ -70,24 +71,29 @@ The Admin module is responsible for managing trainer information.
 - Add New Trainer
 - View All Trainers
 - Update Trainer Details
-- Delete Trainer Records
+- Delete Trainer Details
 - Manage Trainer Information
-- Logout
+- Admin Logout
 
 ### Admin Workflow
 
-1. Admin logs in using admin credentials.
-2. Admin is redirected to the Admin Dashboard.
-3. Admin can manage trainer records.
+1. Admin enters login credentials.
+2. The system validates the credentials.
+3. Admin is redirected to the dashboard.
 4. Admin can add new trainers.
-5. Admin can view, update, and delete trainer details.
-6. Admin can log out securely.
+5. Admin can view all trainer records.
+6. Admin can update or delete trainer details.
+7. Admin can log out securely.
+
+### Admin Access
+
+Admin login provides access to the administrative functionalities of the application.
 
 ---
 
-## 5. Trainer Module
+## Trainer Module
 
-The Trainer module allows trainers to register and manage their professional information.
+The Trainer module allows trainers to access and manage their own information.
 
 ### Trainer Functionalities
 
@@ -95,123 +101,111 @@ The Trainer module allows trainers to register and manage their professional inf
 - Trainer Login
 - Trainer Dashboard
 - View Profile
-- Edit Profile
-- Update Technical Skills
-- Update Experience
-- Update Qualification
-- Logout
+- Update Professional Details
+- View Technical Skills
+- View Experience
+- View Qualification
+- Trainer Logout
 
 ### Trainer Workflow
 
-1. A new trainer registers by providing personal and professional details.
-2. The trainer logs in using registered credentials.
-3. The trainer is redirected to the Trainer Dashboard.
-4. The trainer can view their profile information.
-5. The trainer can update professional details.
-6. The trainer can log out securely.
+1. Trainer registers with the required information.
+2. Trainer logs in using registered credentials.
+3. The system validates the login details.
+4. Trainer accesses the dashboard.
+5. Trainer can view their profile.
+6. Trainer can update professional information.
+7. Trainer can log out.
 
 ---
 
-## 6. Key Features
+## Key Features
 
-- Role-Based Login System
-- Separate Admin and Trainer Modules
+- Role-Based Login
+- Admin and Trainer Modules
 - Trainer Registration
-- Secure Session Management
-- Admin Dashboard
-- Trainer Dashboard
-- Add, View, Update, and Delete Trainer Records
-- Trainer Profile Management
-- MySQL Database Connectivity
-- Authentication Filter
+- CRUD Operations
+- Session Management
+- Authentication Filters
+- Database Connectivity
 - Exception Handling
 - Layered Architecture
+- Profile Management
 
 ---
 
-## 7. Technologies Used
+## Technologies Used
 
-| Technology | Purpose |
+| Category | Technologies |
 |---|---|
-| HTML | Structure of web pages |
-| CSS | Styling and design |
-| JSP | Presentation Layer |
-| Java | Backend Programming |
-| Servlets | Request Handling |
-| JDBC | Database Connectivity |
-| MySQL | Database Management |
-| Apache Tomcat 9 | Server |
-| Eclipse IDE | Development Environment |
-| JDK 22 | Java Development Kit |
+| Frontend | HTML, CSS, JSP |
+| Backend | Java, Servlets |
+| Database Connectivity | JDBC |
+| Database | MySQL |
+| Server | Apache Tomcat 9 |
+| IDE | Eclipse IDE |
+| JDK | Java JDK 22 |
 
 ---
 
-## 8. Project Architecture
+## Project Architecture
 
-The project follows a layered architecture to separate different responsibilities.
+The project follows a layered architecture.
 
-### Architecture Flow
+### Application Flow
 
-Browser → JSP → Controller Servlets → Service Layer → DAO Layer → MySQL Database
+**Browser → JSP Pages → Controller (Servlets) → Service Layer → DAO Layer → MySQL Database**
 
-### Package Structure
+### Layers Description
 
-**1. Model Layer**
+**1. JSP Layer**
 
-Contains Java classes that represent trainer information.
+Displays the user interface and dynamic web pages.
 
 **2. Controller Layer**
 
-Contains Servlets that handle incoming HTTP requests and responses.
+Servlets handle incoming HTTP requests and control application flow.
 
 **3. Service Layer**
 
-Contains business logic and validation.
+Contains the application business logic.
 
 **4. DAO Layer**
 
-Handles database operations using JDBC.
+Performs database operations using JDBC.
 
-**5. Exception Layer**
+**5. Model Layer**
 
-Contains custom exception classes for handling application errors.
+Contains Java classes representing application data.
 
-**6. Utility Layer**
+**6. Exception Layer**
 
-Contains the DBConnection class to establish database connectivity.
+Handles application errors and exceptions.
 
-**7. Filter Layer**
+**7. Filter**
 
-Contains AuthenticationFilter to restrict unauthorized access based on user roles.
-
-**8. Bootstrap Layer**
-
-Contains AdminBootstrap to initialize the Admin account in the database.
+Supports authentication and access control.
 
 ---
 
-## 9. Database Design
+## Database Design
 
-### Database Name
+**Database Name:** `students_jfs58`
 
-`students_jfs58`
+**Table Name:** `trainer`
 
-### Table Name
+### Trainer Table Structure
 
-`trainer`
-
-### Table Columns
-
-| Column Name | Data Type | Description |
+| Column | Data Type | Description |
 |---|---|---|
-| trainerId | INT | Primary Key |
+| trainerId | INT | Primary Key, Auto Increment |
 | trainerName | VARCHAR(100) | Trainer Name |
-| email | VARCHAR(100) | Email Address |
+| email | VARCHAR(100) | Unique Email |
 | technicalSkills | VARCHAR(255) | Technical Skills |
-| experience | INT | Years of Experience |
-| password | VARCHAR(100) | Login Password |
+| experience | INT | Experience |
+| password | VARCHAR(100) | Password |
 | contactNumber | VARCHAR(15) | Contact Number |
-| qualification | VARCHAR(100) | Educational Qualification |
+| qualification | VARCHAR(100) | Qualification |
 | role | VARCHAR(20) | User Role |
 
 ### SQL Query
@@ -236,35 +230,35 @@ CREATE TABLE trainer (
 
 ---
 
-## 10. Project Documentation
+## Project Documentation
 
-The complete project documentation explains the project overview, objectives, modules, technologies, architecture, and implementation details.
+Click the link below to open the detailed project documentation.
 
-**Documentation Link:**
+### [📄 Click Here – Trainer Management System Documentation](https://docs.google.com/document/d/1oF7OjStQmhjl5VepjylK-Ft1bBI1-Txk/edit)
 
-[Click Here to View Project Documentation](https://docs.google.com/document/d/1oF7OjStQmhjl5VepjylK-Ft1bBI1-Txk/edit)
+The documentation link contains the detailed project document provided separately.
 
 ---
 
-## 11. Project Presentation and Video
+## Project Presentation and Video
 
-### Project PPT
+### PowerPoint Presentation
 
-[Click Here to View Project Presentation](https://docs.google.com/presentation/d/1XtKntln2OEo7I99AipBxUhr5csfviqIy/edit?slide=id.p1#slide=id.p1)
+[📊 Click Here – View Trainer Management System PPT](https://docs.google.com/presentation/d/1XtKntln2OEo7I99AipBxUhr5csfviqIy/edit?slide=id.p1#slide=id.p1)
 
-### PPT Sharing Link
-
-[Click Here to Open PPT Sharing Link](https://docs.google.com/presentation/d/1XtKntln2OEo7I99AipBxUhr5csfviqIy/edit?usp=sharing&ouid=107387481267746640923&rtpof=true&sd=true)
+[📥 Click Here – Open PPT Sharing Link](https://docs.google.com/presentation/d/1XtKntln2OEo7I99AipBxUhr5csfviqIy/edit?usp=sharing&ouid=107387481267746640923&rtpof=true&sd=true)
 
 ### Project Demonstration Video
 
-[Click Here to Watch Project Demonstration Video](https://drive.google.com/file/d/1ZJo91E5hDW5Chz8RhUHuWojCIgJ3PNwe/view)
+[🎥 Click Here – Project Demonstration Video](https://drive.google.com/file/d/1ZJo91E5hDW5Chz8RhUHuWojCIgJ3PNwe/view?usp=sharing)
 
 ---
 
-## 12. Installation and Setup
+## Installation and Setup
 
 ### Prerequisites
+
+Install the following software before running the project:
 
 - Java JDK 22
 - Eclipse IDE
@@ -274,15 +268,15 @@ The complete project documentation explains the project overview, objectives, mo
 
 ### Steps to Run the Project
 
-1. Install Java JDK and configure the environment variables.
+1. Install Java JDK 22.
 2. Install Eclipse IDE.
 3. Configure Apache Tomcat 9 in Eclipse.
-4. Import the Trainer Management System project into Eclipse.
-5. Create the MySQL database using the provided SQL query.
-6. Configure database credentials in the DBConnection.java file.
-7. Add the MySQL Connector/J library to the project.
-8. Run the project on the Apache Tomcat server.
-9. Open the application in the browser.
+4. Install MySQL Server and MySQL Workbench.
+5. Import the Trainer Management System project into Eclipse.
+6. Create the database `students_jfs58`.
+7. Execute the required SQL queries.
+8. Configure database credentials in `DBConnection.java`.
+9. Run the project using the Tomcat server.
 
 ### Application URL
 
@@ -292,31 +286,29 @@ http://localhost:8080/TrainerManagement/login.jsp
 
 ---
 
-## 13. Future Enhancements
+## Future Enhancements
 
 The following features can be added in future versions:
 
 - Course Management
 - Batch Management
 - Student Management
-- Attendance Management
+- Attendance Tracking
 - Assignment Management
 - Class Scheduling
 - Announcements
 
 ---
 
-## 14. Conclusion
+## Conclusion
 
-The Trainer Management System provides an efficient and centralized platform for managing trainer information.
+The Trainer Management System provides a centralized platform for managing trainer information. It simplifies trainer management through Admin and Trainer modules and uses Java Full Stack technologies with MySQL database connectivity.
 
-The project demonstrates the implementation of Java Full Stack Web Development concepts such as JSP, Servlets, JDBC, MySQL, session management, authentication filters, exception handling, and layered architecture.
-
-It simplifies trainer record management and provides separate functionalities for Admin and Trainers.
+The project improves the process of maintaining trainer records and provides separate functionalities for Admin and Trainers.
 
 ---
 
-### Developed By
+## Developed By
 
 **Kavya Sirugubattula**
 
